@@ -1,0 +1,11 @@
+🎯 Project 1 — CLI Task Manager
+Goal: Warm up your coding muscles, get used to writing clean, modular code.
+Language: Pick Python or Node.js (your call, both are good for backend).
+Requirements (like a company ticket):
+A command-line app (run in terminal).
+Features:
+    Add a task with a description.
+    List all tasks (with status: pending/done).
+    Mark a task as done.
+    Delete a task.
+ Store tasks in a file (JSON or CSV).
